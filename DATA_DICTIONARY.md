@@ -32,6 +32,30 @@ One row per play. Fees are posted minimums for one performance.
 | `fee_after`, `date_after`, `url_after` | Fee on November 5, 2026 |
 | `last_fee_before_sale`, `date_before_sale`, `url_before_sale` | Latest fee found before the sale |
 
+## fee_history.csv
+One row per play. Fees are posted minimums for one performance.
+
+| Column | Meaning |
+|---|---|
+| `title` | Title of the play |
+| `old_fee`, `old_first_date`, `url_old_first`, `old_last_date`, `url_old_last` | The old fee, and the first and last readings found at it |
+| `new_fee`, `new_date`, `url_new` | The new fee, and a reading of it from before the sale |
+
+## reported_fees.csv
+One row per amount.
+
+| Column | Meaning |
+|---|---|
+| `reported_by`, `posted`, `url` | Who gave the figure, when, and where |
+| `publisher`, `what`, `period`, `amount` | What the figure is for |
+
+## order_2022_comparison.csv
+One row per input. `date` is a day for prices and a month for the Consumer Price Index.
+
+| Column | Meaning |
+|---|---|
+| `item`, `value`, `date`, `url` | Name, value, date and source |
+
 ## dps_books.csv
 One row per title.
 

@@ -102,6 +102,30 @@ check("  That is almost one in", round(float(new_house / (new_house - old_house)
 check("Schools the writer can lose and break even, percent", percent(new_writer - old_writer, new_writer), 1.9)
 check("  That is about one in", round(float(new_writer / (new_writer - old_writer))), 53)
 
+section("The same order in July 2022 and November 2026 (order_2022_comparison.csv)")
+y = {r["item"]: D(r["value"]) for r in load("order_2022_comparison.csv")}
+def split(fee, book):
+    rights, scripts = x["performances"] * fee, x["books_in_order"] * book
+    writer = fs * rights + bs * scripts
+    return rights + scripts, writer, rights + scripts - writer
+then, today = split(y["fee_2022"], y["book_2022"]), split(y["fee_2026"], y["book_2026"])
+check("School paid in 2022", f"${then[0]:.2f}", "$708.95")
+check("School pays in 2026", f"${today[0]:.2f}", "$835.00")
+check("Extra for the school", f"${today[0] - then[0]:.2f}", "$126.05")
+check("Writer's part of the extra", f"${today[1] - then[1]:.3f}", "$26.605")
+check("House's part of the extra, before costs", f"${today[2] - then[2]:.3f}", "$99.445")
+check("Writer's total, percent change", percent(today[1] - then[1], then[1]), 6.3)
+check("House's total, percent change, before costs", percent(today[2] - then[2], then[2]), 34.5)
+check("Consumer prices, percent change", percent(y["cpi_u_2026"] - y["cpi_u_2022"], y["cpi_u_2022"]), 13.4)
+
+section("Fee increases before the sale (fee_history.csv)")
+hist = load("fee_history.csv")
+rise = Counter((h["old_fee"], h["new_fee"]) for h in hist)
+check("Plays", len(hist), 8)
+check("Went from $125 to $130", rise[("125.00", "130.00")], 7)
+check("Admissions went from $100 to $120", rise[("100.00", "120.00")], 1)
+check("Every new fee was posted before the May 8, 2025 sale", all(h["new_date"] < SALE for h in hist), True)
+
 section("Polly's year (order_example.csv; an invented example)")
 rights = x["polly_schools"] * x["polly_fee_per_school"]
 copies = x["polly_schools"] * x["polly_books_per_school"]
@@ -114,7 +138,7 @@ check("Polly, from books", f"${bs * scripts:,.2f}", "$280.80")
 check("Polly, total", f"${fs * rights + bs * scripts:,.2f}", "$1,240.80")
 
 section("Links")
-for name in ("samuel_french_books.csv", "samuel_french_ebooks.csv", "samuel_french_all_readings.csv", "nightly_fees.csv", "dps_books.csv", "dramatic_publishing.csv"):
+for name in ("samuel_french_books.csv", "samuel_french_ebooks.csv", "samuel_french_all_readings.csv", "nightly_fees.csv", "dps_books.csv", "dramatic_publishing.csv", "fee_history.csv", "reported_fees.csv", "order_2022_comparison.csv"):
     rows = load(name)
     links = [v for r in rows for k, v in r.items() if k.startswith("url")]
     check(f"{name}: every price has a link", bool(links) and all(v.startswith("https://") for v in links), True)

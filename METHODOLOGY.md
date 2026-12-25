@@ -22,6 +22,14 @@ The eleven weren't picked at random and don't stand for the whole catalog.
 
 The fee is the minimum per performance posted on the play's licensing page. Actual quotes can be higher. A play is included if a fee was found after the sale but before its old book price was last seen, and again on November 5, 2026. The fee matched on both dates for all eight. A change that was later reversed wouldn't show.
 
+## Fees before the sale: the same eight plays
+
+`fee_history.csv` uses the same licensing pages. `old_first_date` and `old_last_date` are the first and last readings found at the old fee, and `new_date` is a reading at the new one from before May 8, 2025. Not every saved page was read, so the change falls somewhere between `old_last_date` and `new_date`, and for *Gem of the Ocean* and *Skylight* that window is wide.
+
+## Reported fees
+
+`reported_fees.csv` holds amounts people gave in a public Educational Theatre Association thread in April and May 2023. DPS belonged to Broadway Licensing then. The amounts are theirs and weren't checked against invoices.
+
 ## DPS: 23 books
 
 These are the DPS plays, out of 262 matched by ISBN to old DPS catalogs, for which the Internet Archive had a priced copy of Concord's shop page from before November 2026. Twenty of the 23 copies date from December 2025 or later. `first_price` is the earliest price found, not the price when the book first went on sale.
@@ -35,6 +43,8 @@ These are plays with a book price and nightly fee found on two dates. The earlie
 ## The examples
 
 `order_example.csv` marks each input as observed, assumption or example. The *Our Town* order uses the performances and book count in a Deer Creek, Oklahoma, school board document from October 2026. Shipping, tax and agents' commissions are left out.
+
+`order_2022_comparison.csv` prices the same order on July 4, 2022, when the Internet Archive saved both the licensing page and the shop page, and on November 5, 2026. Both use the assumed 80 and 10 percent shares. Inflation is the CPI-U, all items, not seasonally adjusted, for July 2022 and November 2026.
 
 "Polly" is an invented playwright, and her twelve schools are invented too.
 

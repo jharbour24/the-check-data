@@ -12,10 +12,13 @@ A school that puts on a play pays a fee for each performance and buys a script f
 |---|---|
 | `data/samuel_french_books.csv` | Eleven Samuel French paperbacks, all of which went up. Ten started at $10.95 and one at $11.95. By November 2026, five were $13, one was $14 and five were $15. |
 | `data/samuel_french_ebooks.csv` | Five of the eleven also come as e-books. Each went from $9.95 to $11.95. |
-| `data/nightly_fees.csv` | For eight of the eleven, the minimum fee per performance could be compared. None changed. |
+| `data/nightly_fees.csv` | For eight of the eleven, the minimum fee per performance could be compared from after the sale to November 2026. None changed. |
 | `data/dps_books.csv` | Of 23 DPS books, 21 were already $13, $14 or $15 the first time a price was found in Concord's shop. Two were $13 in 2023, before the sale. |
 | `data/dramatic_publishing.csv` | Twenty plays from Dramatic Publishing, a separate company. Every book went up $1 and every nightly fee $10. |
 | `data/samuel_french_all_readings.csv` | Every price found for the eleven paperbacks and five e-books, 2022 to 2026. |
+| `data/fee_history.csv` | Before the sale, Concord had already raised the minimum fee on all eight of those plays: seven from $125 to $130, and *Admissions* from $100 to $120. |
+| `data/order_2022_comparison.csv` | The *Our Town* order at July 2022 and November 2026 prices, with the Consumer Price Index for both months. |
+| `data/reported_fees.csv` | Fees a playwright and a teacher reported on a public message board in 2023. Not independently checked. |
 | `data/order_example.csv` | Inputs to the essay's examples, marked observed, assumption or example. |
 
 ## What these prices don't show
@@ -31,6 +34,8 @@ A school that puts on a play pays a fee for each performance and buys a script f
 The essay's examples give the writer **80 percent of the performance fee and 10 percent of the book's list price**. Both are assumptions. No contract for *Our Town* was seen, and these aren't the Wilder estate's terms. "The house" means the licensing company's part before printing or any other cost.
 
 With those shares, four performances of *Our Town* and 21 books cost $85.05 more at the new book price. The writer gets $8.51 of it and the house $76.54. The writer's total goes up, but their share of the order falls from 58.5 to 53.6 percent.
+
+Between July 4, 2022 and November 2026 the same order went from $708.95 to $835. Of the extra $126.05, the writer gets $26.61 and the house $99.44. The writer's total rose 6.3 percent and the house's 34.5 percent, before the house's costs. Consumer prices rose 13.4 percent.
 
 If some schools stop ordering, the house's total stays level until it loses 19.8 percent of them, almost one in five. The writer's stays level until 1.9 percent, about one in 53. This is arithmetic. No school in the data is known to have stopped.
 

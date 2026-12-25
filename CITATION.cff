@@ -5,7 +5,7 @@ title: "The Check: the data"
 authors:
   - family-names: Harbour
     given-names: Jared
-version: "1.0.0"
+version: "1.1.0"
 date-released: 2026-12-25
 license: [MIT, CC-BY-4.0]
 repository-code: "https://github.com/jharbour24/the-check-data"
