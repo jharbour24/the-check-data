@@ -1,0 +1,13 @@
+item,value,kind,note
+books_in_order,21,example,"Same count as the Deer Creek, Oklahoma, estimate of October 2026"
+performances,4,example,Same count as the Deer Creek estimate
+fee_per_performance,130.00,observed,"Our Town, minimum posted by Concord. See nightly_fees.csv"
+old_book_price,10.95,observed,"Our Town, 2026-01-14. See samuel_french_books.csv"
+new_book_price,15.00,observed,"Our Town, 2026-05-21. See samuel_french_books.csv"
+writer_share_of_fee,0.80,assumption,No contract seen. Not the Wilder estate's terms
+writer_share_of_books,0.10,assumption,Of list price. No contract seen. Not the Wilder estate's terms
+ticket_price,10.00,example,Same price as the Deer Creek estimate
+polly_schools,12,example,The invented playwright in the essay
+polly_fee_per_school,100.00,example,One performance each
+polly_books_per_school,18,example,One per part
+polly_book_price,13.00,example,A common price in Concord's shop in November 2026
